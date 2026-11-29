@@ -6,6 +6,10 @@ jobs:
   label:
     name: Label issue and pull requests
     runs-on: ubuntu-latest
+    # The repository's default token is read-only; labeler needs to write labels
+    permissions:
+      contents: read
+      pull-requests: write
     steps:
       - uses: actions/labeler@v4
         with:
