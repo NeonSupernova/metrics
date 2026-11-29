@@ -27,7 +27,7 @@ jobs:
         run: git checkout master
       - name: Format code
         run: |
-          npm install -g dprint
+          npm install -g dprint@0.41.0
           mkdir -v -p /home/runner/.cache/dprint/cache
           npx dprint fmt --config .github/config/dprint.json
       - name: Publish formatted code
