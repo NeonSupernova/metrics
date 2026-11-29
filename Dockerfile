@@ -1,6 +1,13 @@
 # Base image
 FROM node:20-bookworm-slim
 
+# Environment variables
+# Set before `npm ci` so puppeteer skips downloading its own Chrome; google-chrome-stable is used instead
+# (puppeteer >= 20 only reads PUPPETEER_SKIP_DOWNLOAD; PUPPETEER_SKIP_CHROMIUM_DOWNLOAD is kept for older versions)
+ENV PUPPETEER_SKIP_DOWNLOAD true
+ENV PUPPETEER_SKIP_CHROMIUM_DOWNLOAD true
+ENV PUPPETEER_BROWSER_PATH "google-chrome-stable"
+
 # Copy repository
 COPY . /metrics
 WORKDIR /metrics
@@ -29,10 +36,6 @@ RUN chmod +x /metrics/source/app/action/index.mjs \
   # Install node modules and rebuild indexes
   && npm ci \
   && npm run build
-
-# Environment variables
-ENV PUPPETEER_SKIP_CHROMIUM_DOWNLOAD true
-ENV PUPPETEER_BROWSER_PATH "google-chrome-stable"
 
 # Execute GitHub action
 ENTRYPOINT node /metrics/source/app/action/index.mjs
