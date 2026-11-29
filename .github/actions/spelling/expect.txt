@@ -13,11 +13,13 @@ audioscrobbler
 Autoloaded
 automator
 backreference
+bitcoin
 Bizau
 blankslate
 blog
 brackethighlighter
 btn
+buildx
 cacheable
 cakeday
 captcha
@@ -30,12 +32,14 @@ cmake
 codelines
 codemirror
 codeql
+coingecko
 colorsets
 Consolas
 coord
 csso
 CVE
 cwd
+dajneem
 datapoints
 dded
 dependabot
@@ -71,6 +75,7 @@ eqeqeq
 erged
 esm
 eugeneware
+eur
 eviewed
 expr
 expressjs
@@ -99,6 +104,7 @@ geopath
 getrecenttracks
 gettopartists
 gettoptracks
+gha
 ghactions
 ghcr
 ghquery
@@ -153,6 +159,7 @@ isocalendar
 itemprop
 itunes
 jellyfin
+jpy
 jshemas
 kacst
 keyup
@@ -212,6 +219,7 @@ NOASSERTION
 nocase
 nodeca
 nodejs
+nokogiri
 notoken
 octicon
 OCTO
@@ -221,6 +229,7 @@ octonaut
 octoraw
 oid
 ommented
+opencontainers
 opengraph
 optimizable
 orked
@@ -335,6 +344,7 @@ urgentlowalert
 uri
 urlencoded
 URLTo
+usd
 usermod
 usernames
 ushed
